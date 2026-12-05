@@ -8,7 +8,7 @@ Je recherche un poste d'ingénieure logiciel junior à Sousse, à Monastir ou en
 
 | Projet | Description | Technologies |
 | --- | --- | --- |
-| **MedIQ** : [interface](https://github.com/omriibtihel/pfe_frontend), [API](https://github.com/omriibtihel/pfe_backend), [plateforme en ligne](http://ct-iama.org/app/medicalvision) | Plateforme d'apprentissage automatique pour données médicales tabulaires, utilisée par des médecins chercheurs. Projet de fin d'études, noté 18/20 | React, TypeScript, FastAPI, PostgreSQL, scikit-learn, SHAP |
+| **MedIQ** : [interface](https://github.com/omriibtihel/mediq-frontend), [API](https://github.com/omriibtihel/mediq-backend), [plateforme en ligne](http://ct-iama.org/app/medicalvision) | Plateforme d'apprentissage automatique pour données médicales tabulaires, utilisée par des médecins chercheurs. Projet de fin d'études, noté 18/20 | React, TypeScript, FastAPI, PostgreSQL, scikit-learn, SHAP |
 | [Atelio](https://github.com/omriibtihel/atelio) | GMAO pour PME industrielles : ordres de travail, maintenance préventive, pièces détachées, indicateurs MTBF et MTTR | FastAPI, PostgreSQL, React, TypeScript, Docker |
 | [PrediMaint](https://github.com/omriibtihel/predimaint) | Maintenance prédictive explicable : risque de panne, explications SHAP, seuil d'alerte fixé par le coût, suivi de dérive | scikit-learn, SHAP, FastAPI, Docker |
 
